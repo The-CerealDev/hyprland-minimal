@@ -1,0 +1,10 @@
+#!/bin/bash
+# Startup apps
+exec-once = dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP
+exec-once = systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP
+exec-once = nm-applet
+exec-once = waybar
+exec-once = swaync
+exec-once = hypridle
+exec-once = wl-paste --type text --watch cliphist store
+exec-once = wl-paste --type image --watch cliphist store
